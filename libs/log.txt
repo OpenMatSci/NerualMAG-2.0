@@ -1,0 +1,1 @@
+分布式 rFFT vs torch.fft.rfftn 最大误差: 8.765741e+00
