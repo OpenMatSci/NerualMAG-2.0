@@ -88,7 +88,9 @@ if __name__ == '__main__':
     for rand_seed in rand_seed_list:
         all_results = []  
         baseline_result = None 
-        files = [f for f in os.listdir(path0) if r"split" + str(args.split) + r"_deg" + str(args.deg) in f and str(rand_seed) in f]
+        files = [f for f in os.listdir(path0) 
+                 if r"split" + str(args.split) + r"_deg" + str(args.deg) in f 
+                 and str(rand_seed) in f]
         if len(files) == 0:
             print("No files found for rand_seed: {}".format(rand_seed))
             continue

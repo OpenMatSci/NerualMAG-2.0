@@ -192,7 +192,7 @@ if __name__ == '__main__':
         if args.experiment == 'random_material':
             args.Ms = 400 + np.random.rand()*800
             args.Ax = 3e-7 + np.random.rand()*4e-7
-        if args.experiment == 'random_shape':
+        elif args.experiment == 'random_shape':
             mask = create_random_mask((args.w,args.w),30,fixshape=True,seed=rand_seed)
             mask = mask[:,:,:,0]
         else:
